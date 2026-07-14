@@ -2,7 +2,7 @@ import Icon from '@/components/ui/icon';
 import { Button } from '@/components/ui/button';
 
 const BANNER =
-  'https://cdn.poehali.dev/projects/4523a6ba-ef29-4d37-98ea-9652ebecc62c/bucket/91abf067-4433-4237-bb69-65bc0725dee0.png';
+  'https://cdn.poehali.dev/projects/4523a6ba-ef29-4d37-98ea-9652ebecc62c/bucket/35d9b497-e676-4978-95b9-fdf9500a79ae.png';
 
 const go = (href: string) =>
   document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
