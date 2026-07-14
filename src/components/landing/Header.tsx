@@ -54,7 +54,7 @@ const Header = () => {
 
         <div className="hidden lg:block">
           <Button
-            onClick={() => go('#booking')}
+            onClick={() => go('#contacts')}
             className="bg-gold text-deepblue hover:bg-gold/90 font-semibold rounded-full px-6"
           >
             Забронировать
@@ -83,7 +83,7 @@ const Header = () => {
               </button>
             ))}
             <Button
-              onClick={() => go('#booking')}
+              onClick={() => go('#contacts')}
               className="mt-4 bg-gold text-deepblue hover:bg-gold/90 font-semibold rounded-full"
             >
               Забронировать

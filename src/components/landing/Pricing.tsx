@@ -70,7 +70,7 @@ const Pricing = () => {
 
         <div className="text-center mt-10">
           <Button
-            onClick={() => go('#booking')}
+            onClick={() => go('#contacts')}
             size="lg"
             className="bg-gold text-deepblue hover:bg-gold/90 font-semibold rounded-full px-10 h-14"
           >

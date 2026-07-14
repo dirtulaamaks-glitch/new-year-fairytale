@@ -9,7 +9,6 @@ import Accommodation from '@/components/landing/Accommodation';
 import Breakfast from '@/components/landing/Breakfast';
 import Holidays from '@/components/landing/Holidays';
 import Legend from '@/components/landing/Legend';
-import Booking from '@/components/landing/Booking';
 import Footer from '@/components/landing/Footer';
 
 const Index = () => {
@@ -27,7 +26,6 @@ const Index = () => {
         <Accommodation />
         <Breakfast />
         <Holidays />
-        <Booking />
       </main>
       <Footer />
     </div>

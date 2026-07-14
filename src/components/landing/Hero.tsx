@@ -47,7 +47,7 @@ const Hero = () => {
 
           <div className="mt-9 flex flex-wrap gap-4 reveal" style={{ animationDelay: '0.7s' }}>
             <Button
-              onClick={() => go('#booking')}
+              onClick={() => go('#contacts')}
               size="lg"
               className="bg-gold text-deepblue hover:bg-gold/90 font-semibold rounded-full px-8 h-14 text-base glow-pulse"
             >

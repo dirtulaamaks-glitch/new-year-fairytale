@@ -2,7 +2,7 @@ import Icon from '@/components/ui/icon';
 
 const Footer = () => {
   return (
-    <footer className="border-t border-border/40 bg-deepblue py-12">
+    <footer id="contacts" className="border-t border-border/40 bg-deepblue py-12">
       <div className="container">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
           <div className="flex items-center gap-2">
