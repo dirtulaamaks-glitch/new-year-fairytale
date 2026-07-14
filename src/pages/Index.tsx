@@ -19,6 +19,7 @@ const Index = () => {
       <Header />
       <main>
         <Hero />
+        <Legend />
         <Features />
         <NewYearNight />
         <Menu />
@@ -26,7 +27,6 @@ const Index = () => {
         <Accommodation />
         <Breakfast />
         <Holidays />
-        <Legend />
         <Booking />
       </main>
       <Footer />
