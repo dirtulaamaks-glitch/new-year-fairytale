@@ -17,7 +17,7 @@ const Legend = () => {
       <div className="absolute inset-0 bg-gradient-to-b from-deepblue via-[#0a1730] to-deepblue" />
       <div className="container relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
-          <div className="relative rounded-3xl overflow-hidden min-h-[400px] glass-gold">
+          <div className="relative rounded-3xl overflow-hidden h-64 sm:h-80 lg:h-auto lg:min-h-[400px] glass-gold">
             <img
               src={LEGEND_IMG}
               alt="Легенда о Серебряном копытце"
@@ -30,7 +30,8 @@ const Legend = () => {
                 className="absolute gem-shimmer"
                 style={{ top: g.top, left: g.left, color: g.color, animationDelay: g.delay }}
               >
-                <Icon name="Gem" size={22} />
+                <Icon name="Gem" size={16} className="sm:hidden" />
+                <Icon name="Gem" size={22} className="hidden sm:block" />
               </span>
             ))}
           </div>

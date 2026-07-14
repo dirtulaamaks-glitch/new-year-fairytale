@@ -16,7 +16,7 @@ const Breakfast = () => {
       <div className="absolute inset-0 bg-gradient-to-b from-deepblue via-[#0b1a3a] to-deepblue" />
       <div className="container relative z-10">
         <div className="grid lg:grid-cols-2 gap-10 items-center max-w-6xl mx-auto">
-          <div className="relative rounded-3xl overflow-hidden min-h-[360px] glass-gold order-2 lg:order-1">
+          <div className="relative rounded-3xl overflow-hidden h-56 sm:h-72 lg:h-auto lg:min-h-[360px] glass-gold order-2 lg:order-1">
             <img
               src={BREAKFAST_IMG}
               alt="Поздний праздничный завтрак 1 января"

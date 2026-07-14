@@ -69,7 +69,7 @@ const Menu = () => {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-8 items-stretch max-w-5xl mx-auto">
-          <div className="relative rounded-3xl overflow-hidden min-h-[320px] glass-gold">
+          <div className="relative rounded-3xl overflow-hidden h-56 sm:h-72 lg:h-auto lg:min-h-[320px] glass-gold">
             <img
               src={DISH_IMG}
               alt="Новогоднее праздничное меню"

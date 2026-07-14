@@ -13,7 +13,7 @@ const Hero = () => {
       <img
         src={BANNER}
         alt="Новогодняя сказка Серебряное копытце — AMAKS Отель Тула"
-        className="absolute inset-0 w-full h-full object-cover object-center"
+        className="absolute inset-0 w-full h-full object-cover object-[68%_center] sm:object-center"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-deepblue via-deepblue/40 to-deepblue/10" />
       <div className="absolute inset-0 bg-gradient-to-r from-deepblue/60 via-transparent to-transparent" />
